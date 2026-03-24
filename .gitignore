@@ -1,0 +1,20 @@
+# Ambiente Virtuale (Cartella pesantissima, non va su GitHub)
+venv/
+ENV/
+env/
+
+# Cache di Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File di dati generati (Ognuno se li genera sul proprio PC)
+access.log
+features.csv
+
+# File di configurazione di VS Code (Opzionale)
+.vscode/
+
+# File di sistema
+.DS_Store
+Thumbs.db
